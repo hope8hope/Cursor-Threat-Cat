@@ -1,0 +1,23 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Python local server leftovers
+__pycache__/
+
+# Dependency folders (if added later)
+node_modules/
+
+# Build/output (if added later)
+dist/
+build/
+coverage/
+
+# Temp files
+*.tmp
+*.temp

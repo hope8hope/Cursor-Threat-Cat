@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cursor Threat</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg-a: #0f1720;
+      --bg-b: #1c2328;
+      --panel: rgba(9, 12, 16, 0.72);
+      --panel-border: rgba(192, 216, 230, 0.24);
+      --text: #e5eef2;
+      --accent: #ff8b7d;
+    }
+
+    html,
+    body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: linear-gradient(160deg, var(--bg-a), var(--bg-b));
+      color: var(--text);
+      font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+      user-select: none;
+      cursor: none;
+    }
+
+    canvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" aria-label="Cursor Threat Game"></canvas>
+  <script src="main.js"></script>
+</body>
+</html>
